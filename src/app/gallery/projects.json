@@ -1630,5 +1630,13 @@
     "codeUrl": "https://github.com/studyloops37238/mediTrack",
     "githubUsername": "studyloops37238",
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
+  },
+  {
+    "recordId": "TKAman23-bike-transit",
+    "projectName": "Bike Transit",
+    "demoUrl": "https://tkaman23.github.io/bike_transit/",
+    "codeUrl": "https://github.com/TKAman23/bike_transit",
+    "githubUsername": "TKAman23",
+    "imageSrc": "/gallery/screenshots/TKAman23-bike-transit.webp"
   }
 ]
